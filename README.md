@@ -63,8 +63,7 @@ Here is one of my highlighted projects:
 
 ## 💭 Quote I Believe In
 
-> "Consistency beats perfection."
-
+> “it works on my machine 💅✨”
 ---
 
 ✨ Thanks for visiting my profile!
